@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<DragonStringState presetIndex="-1" presetName="26 Dragon Night">
+  <PARAM id="attack" value="0.8999999761581421"/>
+  <PARAM id="chorusDepth" value="0.6000000238418579"/>
+  <PARAM id="chorusMix" value="0.449999988079071"/>
+  <PARAM id="chorusRate" value="0.2199999839067459"/>
+  <PARAM id="cutoff" value="2400.00048828125"/>
+  <PARAM id="decay" value="1.99999988079071"/>
+  <PARAM id="delayFeedback" value="0.5"/>
+  <PARAM id="delayMix" value="0.300000011920929"/>
+  <PARAM id="delayTime" value="0.6200000047683716"/>
+  <PARAM id="distDepth" value="0.2199999988079071"/>
+  <PARAM id="distFreq" value="2000.000122070312"/>
+  <PARAM id="distMix" value="0.1500000059604645"/>
+  <PARAM id="engine" value="2.0"/>
+  <PARAM id="filterType" value="0.0"/>
+  <PARAM id="pan" value="0.0"/>
+  <PARAM id="release" value="3.000000238418579"/>
+  <PARAM id="resonance" value="0.2599999904632568"/>
+  <PARAM id="revDamping" value="0.6499999761581421"/>
+  <PARAM id="revMix" value="0.5199999809265137"/>
+  <PARAM id="revSize" value="0.9100000262260437"/>
+  <PARAM id="revSoftness" value="0.6000000238418579"/>
+  <PARAM id="sustain" value="0.800000011920929"/>
+  <PARAM id="syncLeft" value="12.0"/>
+  <PARAM id="syncRight" value="11.0"/>
+  <PARAM id="voiceMode" value="0.0"/>
+  <PARAM id="volume" value="-1.0"/>
+  <PARAM id="width" value="1.399999976158142"/>
+</DragonStringState>

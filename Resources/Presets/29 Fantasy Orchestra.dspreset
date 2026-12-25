@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<DragonStringState presetIndex="-1" presetName="29 Fantasy Orchestra">
+  <PARAM id="attack" value="0.1999999582767487"/>
+  <PARAM id="chorusDepth" value="0.4000000059604645"/>
+  <PARAM id="chorusMix" value="0.4000000059604645"/>
+  <PARAM id="chorusRate" value="0.6500001549720764"/>
+  <PARAM id="cutoff" value="10500.0"/>
+  <PARAM id="decay" value="1.199999928474426"/>
+  <PARAM id="delayFeedback" value="0.300000011920929"/>
+  <PARAM id="delayMix" value="0.1599999964237213"/>
+  <PARAM id="delayTime" value="0.4000000059604645"/>
+  <PARAM id="distDepth" value="0.07999999821186066"/>
+  <PARAM id="distFreq" value="6999.99951171875"/>
+  <PARAM id="distMix" value="0.05000000074505806"/>
+  <PARAM id="engine" value="7.0"/>
+  <PARAM id="filterType" value="0.0"/>
+  <PARAM id="pan" value="0.0"/>
+  <PARAM id="release" value="1.699999809265137"/>
+  <PARAM id="resonance" value="0.1400000005960464"/>
+  <PARAM id="revDamping" value="0.3499999940395355"/>
+  <PARAM id="revMix" value="0.4399999976158142"/>
+  <PARAM id="revSize" value="0.8700000047683716"/>
+  <PARAM id="revSoftness" value="0.300000011920929"/>
+  <PARAM id="sustain" value="0.8500000238418579"/>
+  <PARAM id="syncLeft" value="9.0"/>
+  <PARAM id="syncRight" value="6.0"/>
+  <PARAM id="voiceMode" value="0.0"/>
+  <PARAM id="volume" value="-2.0"/>
+  <PARAM id="width" value="1.649999976158142"/>
+</DragonStringState>

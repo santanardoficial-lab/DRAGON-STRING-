@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<DragonStringState presetIndex="-1" presetName="30 Dragon Final Boss">
+  <PARAM id="attack" value="0.09999997913837433"/>
+  <PARAM id="chorusDepth" value="0.699999988079071"/>
+  <PARAM id="chorusMix" value="0.5"/>
+  <PARAM id="chorusRate" value="0.5"/>
+  <PARAM id="cutoff" value="6000.0"/>
+  <PARAM id="decay" value="1.299999713897705"/>
+  <PARAM id="delayFeedback" value="0.5"/>
+  <PARAM id="delayMix" value="0.2800000011920929"/>
+  <PARAM id="delayTime" value="0.4600000381469727"/>
+  <PARAM id="distDepth" value="0.699999988079071"/>
+  <PARAM id="distFreq" value="4500.0"/>
+  <PARAM id="distMix" value="0.5"/>
+  <PARAM id="engine" value="8.0"/>
+  <PARAM id="filterType" value="0.0"/>
+  <PARAM id="pan" value="0.0"/>
+  <PARAM id="release" value="2.200000047683716"/>
+  <PARAM id="resonance" value="0.5199999809265137"/>
+  <PARAM id="revDamping" value="0.300000011920929"/>
+  <PARAM id="revMix" value="0.4600000083446503"/>
+  <PARAM id="revSize" value="0.9599999785423279"/>
+  <PARAM id="revSoftness" value="0.25"/>
+  <PARAM id="sustain" value="0.949999988079071"/>
+  <PARAM id="syncLeft" value="8.0"/>
+  <PARAM id="syncRight" value="9.0"/>
+  <PARAM id="voiceMode" value="0.0"/>
+  <PARAM id="volume" value="-6.0"/>
+  <PARAM id="width" value="1.950000047683716"/>
+</DragonStringState>

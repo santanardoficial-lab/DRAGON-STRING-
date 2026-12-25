@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<DragonStringState presetIndex="-1" presetName="05 Fire Orchestra">
+  <PARAM id="attack" value="0.0599999837577343"/>
+  <PARAM id="chorusDepth" value="0.3499999940395355"/>
+  <PARAM id="chorusMix" value="0.300000011920929"/>
+  <PARAM id="chorusRate" value="0.8999999761581421"/>
+  <PARAM id="cutoff" value="10999.9990234375"/>
+  <PARAM id="decay" value="0.4999999701976776"/>
+  <PARAM id="delayFeedback" value="0.2000000029802322"/>
+  <PARAM id="delayMix" value="0.07999999821186066"/>
+  <PARAM id="delayTime" value="0.300000011920929"/>
+  <PARAM id="distDepth" value="0.3499999940395355"/>
+  <PARAM id="distFreq" value="6000.00048828125"/>
+  <PARAM id="distMix" value="0.25"/>
+  <PARAM id="engine" value="8.0"/>
+  <PARAM id="filterType" value="0.0"/>
+  <PARAM id="pan" value="0.0"/>
+  <PARAM id="release" value="0.6999997496604919"/>
+  <PARAM id="resonance" value="0.2000000029802322"/>
+  <PARAM id="revDamping" value="0.4000000059604645"/>
+  <PARAM id="revMix" value="0.3499999940395355"/>
+  <PARAM id="revSize" value="0.800000011920929"/>
+  <PARAM id="revSoftness" value="0.25"/>
+  <PARAM id="sustain" value="0.8500000238418579"/>
+  <PARAM id="syncLeft" value="0.0"/>
+  <PARAM id="syncRight" value="0.0"/>
+  <PARAM id="voiceMode" value="0.0"/>
+  <PARAM id="volume" value="-4.0"/>
+  <PARAM id="width" value="1.600000023841858"/>
+</DragonStringState>
