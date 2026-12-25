@@ -1,0 +1,26 @@
+name: Compilar VST3
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          submodules: recursive
+
+      - name: Configurar
+        run: cmake -S . -B out -A x64
+
+      - name: Compilar
+        run: cmake --build out --config Release --parallel
+
+      - name: Guardar el plugin
+        uses: actions/upload-artifact@v6
+        with:
+          name: DragonString-VST3
+          path: out/**/*.vst3
+          if-no-files-found: error
